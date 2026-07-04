@@ -1,0 +1,32 @@
+<!--
+  Component: Testimonials slider (horizontal snap scroller with prev/next arrows)
+  Behaviour hooks (main.js): [data-slider], [data-slider-track],
+  [data-slider-prev], [data-slider-next]. Cards use .snap-item.
+  Requires: assets/css/style.css, assets/js/main.js, shared Tailwind config.
+-->
+<section class="relative overflow-hidden bg-charcoal py-20 sm:py-28" data-slider>
+  <div class="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between gap-6">
+      <div data-reveal>
+        <p class="text-sm font-600 uppercase tracking-[0.25em] text-gold">In their words</p>
+        <h2 class="mt-3 font-display text-4xl font-800 tracking-tight sm:text-5xl">Trusted by world-class performers</h2>
+      </div>
+      <div class="hidden shrink-0 gap-2 sm:flex">
+        <button data-slider-prev type="button" aria-label="Previous testimonials" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white transition hover:border-gold hover:text-gold"><i class="fa-solid fa-arrow-left"></i></button>
+        <button data-slider-next type="button" aria-label="Next testimonials" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white transition hover:border-gold hover:text-gold"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div data-slider-track class="snap-x-scroller mt-12 flex gap-6 overflow-x-auto px-4 pb-4 sm:px-6 lg:px-8">
+    <!-- Testimonial card (repeat as needed) -->
+    <figure class="snap-item flex w-[85vw] shrink-0 flex-col rounded-3xl border border-white/10 bg-ink p-8 sm:w-[420px]">
+      <i class="fa-solid fa-quote-left text-3xl text-gold/40"></i>
+      <blockquote class="mt-4 text-lg leading-relaxed text-white/90">Momentum helped me discover what I'm really made of. I've set new standards for myself and taken my game — and my life — to a whole new level.</blockquote>
+      <figcaption class="mt-6 flex items-center gap-4 border-t border-white/10 pt-6">
+        <img src="https://i.pravatar.cc/120?img=47" alt="Portrait of Jordan Blake" loading="lazy" width="56" height="56" class="h-14 w-14 rounded-full object-cover ring-2 ring-gold/40" />
+        <div><p class="font-600">Jordan Blake</p><p class="text-sm text-white/50">Grand Slam champion &amp; Olympic gold medalist</p></div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
