@@ -45,8 +45,7 @@ project/
 │   └── fonts/            # (uses Google Fonts by default)
 │
 ├── components/           # Reusable HTML fragments (copy-paste partials)
-│   ├── navbar.html   hero.html   features.html   events.html
-│   ├── testimonials.html   podcast.html   newsletter.html   footer.html
+│   ├── navbar.html   hero.html   footer.html
 │
 └── README.md
 ```
