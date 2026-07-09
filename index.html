@@ -14,8 +14,9 @@
   <meta property="og:type" content="website" />
   <link rel="canonical" href="./index.html" />
 
-  <!-- Favicon (inline SVG, no extra request) --------------------------- -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0b0f'/><text x='50' y='70' font-family='Arial,Helvetica,sans-serif' font-size='58' font-weight='bold' fill='%23e0a83e' text-anchor='middle'>W</text></svg>" />
+  <!-- Favicon (PW logo mark) ------------------------------------------- -->
+  <link rel="icon" type="image/png" href="assets/images/PW-01.png" />
+  <link rel="apple-touch-icon" href="assets/images/PW-01.png" />
 
   <!-- Fonts ------------------------------------------------------------ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -66,21 +67,23 @@
     <nav class="mx-auto flex h-20 max-w-8xl items-center justify-between px-4 sm:px-6 lg:px-8" aria-label="Primary">
       <!-- Logo -->
       <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
-        <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-gold font-display text-lg font-800 text-ink shadow-glow">PW</span>
+        <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
         <span class="font-display text-lg font-700 tracking-tight">PRINCE WASIM</span>
       </a>
 
       <!-- Desktop links -->
       <ul class="hidden items-center gap-8 lg:flex">
-        <li><a href="#keynote" class="text-sm font-500 text-white/80 transition hover:text-gold">Keynote</a></li>
-        <li><a href="#mentorship" class="text-sm font-500 text-white/80 transition hover:text-gold">Mentorship</a></li>
-        <li><a href="#audiobook" class="text-sm font-500 text-white/80 transition hover:text-gold">Audiobook</a></li>
-        <li><a href="#moments" class="text-sm font-500 text-white/80 transition hover:text-gold">Moments</a></li>
+        <li><a href="index.html" aria-current="page" class="text-sm font-500 text-gold transition hover:text-gold">Home</a></li>
+        <li><a href="about.html" class="text-sm font-500 text-white/80 transition hover:text-gold">About</a></li>
+        <li><a href="becoming-more.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Becoming More</a></li>
+        <li><a href="speaking.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Speaking</a></li>
+        <li><a href="media.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Media</a></li>
+        <li><a href="contact.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Contact</a></li>
       </ul>
 
       <!-- Desktop actions -->
       <div class="hidden items-center gap-3 lg:flex">
-        <a href="events.html" class="rounded-full bg-gradient-gold px-5 py-2.5 text-sm font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
+        <a href="book.html" class="rounded-full bg-gradient-gold px-5 py-2.5 text-sm font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
       </div>
 
       <!-- Mobile toggle -->
@@ -98,14 +101,15 @@
       <button data-menu-toggle type="button" aria-expanded="false" class="grid h-10 w-10 place-items-center rounded-lg text-white" aria-label="Close menu"><i class="fa-solid fa-xmark text-xl"></i></button>
     </div>
     <ul class="space-y-1">
-      <li><a href="#keynote" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Keynote</a></li>
-      <li><a href="#mentorship" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Mentorship</a></li>
-      <li><a href="#audiobook" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Audiobook</a></li>
-      <li><a href="#moments" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Moments</a></li>
+      <li><a href="index.html" aria-current="page" class="block rounded-lg px-3 py-3 text-base font-500 text-gold transition hover:bg-white/5">Home</a></li>
       <li><a href="about.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">About</a></li>
+      <li><a href="becoming-more.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Becoming More</a></li>
+      <li><a href="speaking.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Speaking</a></li>
+      <li><a href="media.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Media</a></li>
+      <li><a href="contact.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Contact</a></li>
     </ul>
     <div class="mt-8 space-y-3">
-      <a href="events.html" class="block rounded-full bg-gradient-gold px-5 py-3 text-center text-sm font-700 text-ink transition hover:brightness-110">Book Prince Wasim</a>
+      <a href="book.html" class="block rounded-full bg-gradient-gold px-5 py-3 text-center text-sm font-700 text-ink transition hover:brightness-110">Book Prince Wasim</a>
     </div>
   </aside>
 
@@ -138,54 +142,110 @@
         </p>
 
         <div data-reveal style="--delay:.24s" class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a href="coaching.html" class="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
+          <a href="becoming-more.html" class="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
             Start Becoming More <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
           </a>
-          <a href="events.html" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-8 py-4 text-base font-600 text-white backdrop-blur transition hover:border-gold hover:text-gold">
+          <a href="book.html" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-8 py-4 text-base font-600 text-white backdrop-blur transition hover:border-gold hover:text-gold">
             Book Prince Wasim
           </a>
         </div>
       </div>
 
       <!-- Scroll cue -->
-      <a href="#ethos" aria-label="Scroll down" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/60 transition hover:text-gold">
+      <a href="#about" aria-label="Scroll down" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/60 transition hover:text-gold">
         <i class="fa-solid fa-chevron-down animate-bounce text-xl"></i>
       </a>
     </section>
 
     <!-- ================================================================ -->
-    <!-- 3. ETHOS — It's not about becoming someone else                   -->
+    <!-- 3. ABOUT — Who is Prince Wasim?                                   -->
     <!-- ================================================================ -->
-    <section id="ethos" class="relative overflow-hidden bg-ink py-24 sm:py-32">
+    <section id="about" class="relative overflow-hidden bg-ink py-24 sm:py-32">
       <div class="pointer-events-none absolute -left-24 top-1/3 h-96 w-96 rounded-full bg-gold/10 blur-3xl"></div>
-      <div class="mx-auto grid max-w-8xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+      <div class="mx-auto grid max-w-8xl items-start gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <!-- Image -->
-        <div data-reveal class="relative order-last lg:order-first">
+        <div data-reveal class="relative order-last lg:sticky lg:top-28 lg:order-first">
           <div class="overflow-hidden rounded-3xl">
             <img src="assets/images/PW10.png" alt="Prince Wasim speaking candidly outdoors" loading="lazy" width="900" height="1100" class="h-full max-h-[560px] w-full object-cover" />
           </div>
           <div class="absolute -bottom-6 -right-4 hidden rounded-2xl border border-white/10 bg-charcoal/90 p-5 backdrop-blur sm:block">
-            <p class="font-display text-2xl font-800 text-gradient-gold">Become More</p>
-            <p class="mt-1 text-xs text-white/60">of who you're capable of being</p>
+            <p class="font-display text-2xl font-800 text-gradient-gold">Becoming More</p>
+            <p class="mt-1 text-xs text-white/60">than you believed was possible</p>
           </div>
         </div>
 
         <!-- Copy -->
         <div data-reveal style="--delay:.1s">
-          <p class="text-sm font-600 uppercase tracking-[0.25em] text-gold">The mission</p>
+          <p class="text-sm font-600 uppercase tracking-[0.25em] text-gold">Who is Prince Wasim?</p>
           <h2 class="mt-3 font-display text-3xl font-800 leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-            It's not about becoming someone else.
+            About Prince Wasim
           </h2>
+          <p class="mt-4 text-sm font-600 uppercase tracking-wider text-white/60">
+            Award-Winning International Speaker &bull; Entrepreneur &bull; Mentor
+          </p>
           <p class="mt-6 text-xl font-600 text-white/90">
-            It's about becoming <span class="text-gradient-gold">more of who you're capable of being.</span>
+            Helping people become more than they believed was possible.
           </p>
-          <p class="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
-            Whether you're building a business, leading a team, raising a family, or searching for greater purpose, lasting success begins with the person you become.
+          <p class="mt-5 text-lg italic leading-relaxed text-white/75">
+            But before any title — a believer that every meaningful change begins with becoming more.
           </p>
-          <p class="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
-            Through keynote speeches, workshops and mentoring, my mission is simple:
+
+          <h3 class="mt-10 font-display text-2xl font-700 tracking-tight text-white">My Story</h3>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            I believe your life changes when you do.
           </p>
-          <p class="mt-5 font-display text-2xl font-700 text-white">Help people become more.</p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            That belief didn't come from reading a book. It came from living through experiences that challenged everything I thought I knew about success, identity and purpose.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            I grew up in North West London in a hardworking family of entrepreneurs, where ambition and resilience were part of everyday life. At a young age, I memorised the Qur'an, an experience that shaped my discipline and faith in ways I would only truly understand years later.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            Like many young people, I also made mistakes. One chapter of my life led me to prison. Looking back, what felt like the lowest point became one of the greatest turning points of my life. It forced me to slow down, reflect and ask a question that still guides everything I do today:
+          </p>
+          <blockquote class="mt-6 border-l-4 border-gold pl-5 font-display text-xl font-700 italic text-gradient-gold">
+            Who do I need to become?
+          </blockquote>
+          <p class="mt-6 text-lg leading-relaxed text-white/70">
+            That question changed the direction of my life.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            Over the years, I built businesses, studied International Business, Finance and Economics, worked with organisations across different industries, and travelled internationally as a speaker and consultant. But through every achievement, I realised something that has become the foundation of my work:
+          </p>
+          <p class="mt-6 font-display text-xl font-700 text-white">
+            What you build will never outgrow who you are.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            That's why I created Becoming More.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            Not to teach people how to build a brand, earn more money or gain more followers.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            But to help them become the kind of person who can sustain whatever they build.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            Today, whether I'm speaking on arena stages, mentoring entrepreneurs, working with organisations or leading community initiatives, my mission remains the same:
+          </p>
+          <p class="mt-6 font-display text-xl font-700 text-white">
+            To help people become more than they believed was possible.
+          </p>
+          <p class="mt-5 text-lg leading-relaxed text-white/70">
+            Because I believe the greatest investment you'll ever make isn't in your business.
+          </p>
+          <p class="mt-3 text-lg leading-relaxed text-white/70">
+            It isn't in your career.
+          </p>
+          <p class="mt-3 text-lg leading-relaxed text-white/70">
+            It isn't even in your reputation.
+          </p>
+          <p class="mt-6 font-display text-2xl font-700 text-gradient-gold">
+            It's in the person you're becoming.
+          </p>
+
+          <a href="about.html" class="group mt-10 inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-8 py-4 text-base font-600 text-white backdrop-blur transition hover:border-gold hover:text-gold">
+            Learn More About Prince <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+          </a>
         </div>
       </div>
     </section>
@@ -207,7 +267,7 @@
           <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
             A keynote that challenges people to stop waiting for life to change and start becoming the person capable of changing it.
           </p>
-          <a href="events.html" class="group mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
+          <a href="speaking.html" class="group mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
             Explore the Keynote <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
           </a>
         </div>
@@ -237,7 +297,7 @@
             <li class="flex items-start gap-4"><span class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-seedling"></i></span><div><h3 class="font-600">Build a life that reflects who you're becoming</h3></div></li>
           </ul>
 
-          <a href="coaching.html" class="group mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
+          <a href="becoming-more.html" class="group mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
             Start Becoming More <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
           </a>
         </div>
@@ -420,8 +480,8 @@
         <h2 class="font-display text-4xl font-800 tracking-tight sm:text-5xl lg:text-6xl">Ready to <span class="text-gradient-gold">become more?</span></h2>
         <p class="mx-auto mt-5 max-w-xl text-lg text-white/70">Bring the Becoming More message to your stage, team or organisation.</p>
         <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a href="events.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
-          <a href="coaching.html" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-8 py-4 text-base font-600 text-white transition hover:border-gold hover:text-gold">Start Becoming More</a>
+          <a href="book.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
+          <a href="becoming-more.html" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-8 py-4 text-base font-600 text-white transition hover:border-gold hover:text-gold">Start Becoming More</a>
         </div>
       </div>
     </section>
@@ -436,7 +496,7 @@
         <!-- Brand -->
         <div class="lg:col-span-2">
           <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
-            <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-gold font-display text-lg font-800 text-ink">PW</span>
+            <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
             <span class="font-display text-lg font-700">PRINCE WASIM</span>
           </a>
           <p class="mt-5 max-w-sm text-sm leading-relaxed text-white/50">Become the person your future is waiting for. Keynote speeches, workshops and mentoring designed to help people become more.</p>
@@ -452,19 +512,28 @@
         <div>
           <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Explore</h3>
           <ul class="mt-4 space-y-3 text-sm">
-            <li><a href="#keynote" class="text-white/55 transition hover:text-gold">Keynote</a></li>
-            <li><a href="#mentorship" class="text-white/55 transition hover:text-gold">Mentorship</a></li>
-            <li><a href="#audiobook" class="text-white/55 transition hover:text-gold">Audiobook</a></li>
-            <li><a href="#moments" class="text-white/55 transition hover:text-gold">Moments</a></li>
+            <li><a href="index.html" class="text-white/55 transition hover:text-gold">Home</a></li>
+            <li><a href="about.html" class="text-white/55 transition hover:text-gold">About</a></li>
+            <li><a href="becoming-more.html" class="text-white/55 transition hover:text-gold">Becoming More</a></li>
+            <li><a href="speaking.html" class="text-white/55 transition hover:text-gold">Speaking</a></li>
+            <li><a href="media.html" class="text-white/55 transition hover:text-gold">Media</a></li>
+            <li><a href="book.html" class="text-white/55 transition hover:text-gold">Book Prince Wasim</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Bookings</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="mailto:bookings@princewasim.com" class="text-white/55 transition hover:text-gold">bookings@princewasim.com</a></li>
           </ul>
         </div>
 
         <div>
           <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Support</h3>
           <ul class="mt-4 space-y-3 text-sm">
-            <li><a href="#" class="text-white/55 transition hover:text-gold">Contact</a></li>
-            <li><a href="#" class="text-white/55 transition hover:text-gold">Privacy policy</a></li>
-            <li><a href="#" class="text-white/55 transition hover:text-gold">Terms of use</a></li>
+            <li><a href="contact.html" class="text-white/55 transition hover:text-gold">Contact</a></li>
+            <li><a href="privacy.html" class="text-white/55 transition hover:text-gold">Privacy policy</a></li>
+            <li><a href="terms.html" class="text-white/55 transition hover:text-gold">Terms of use</a></li>
           </ul>
         </div>
       </div>

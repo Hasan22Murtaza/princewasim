@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Becoming More — Prince Wasim</title>
+  <meta name="description" content="Becoming More isn't about becoming someone else. It's about becoming more of who you were created to be." />
+  <link rel="canonical" href="./becoming-more.html" />
+  <link rel="icon" type="image/png" href="assets/images/PW-01.png" />
+  <link rel="apple-touch-icon" href="assets/images/PW-01.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: "#0b0b0f", charcoal: "#15151d", gold: { DEFAULT: "#e0a83e", light: "#f2c868", dark: "#b9822a" }, ember: "#e4572e" },
+          fontFamily: { display: ["Sora", "system-ui", "sans-serif"], sans: ["Inter", "system-ui", "sans-serif"] },
+          fontWeight: { 500: "500", 600: "600", 700: "700", 800: "800" },
+          maxWidth: { "8xl": "88rem" },
+          boxShadow: { glow: "0 0 60px -12px rgba(224,168,62,0.45)" },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-ink font-sans text-white antialiased selection:bg-gold selection:text-ink">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-gold focus:px-4 focus:py-2 focus:font-semibold focus:text-ink">Skip to content</a>
+
+  <header data-navbar class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+    <nav class="mx-auto flex h-20 max-w-8xl items-center justify-between px-4 sm:px-6 lg:px-8" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
+        <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
+        <span class="font-display text-lg font-700 tracking-tight">PRINCE WASIM</span>
+      </a>
+      <ul class="hidden items-center gap-8 lg:flex">
+        <li><a href="index.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Home</a></li>
+        <li><a href="about.html" class="text-sm font-500 text-white/80 transition hover:text-gold">About</a></li>
+        <li><a href="becoming-more.html" aria-current="page" class="text-sm font-500 text-gold transition hover:text-gold">Becoming More</a></li>
+        <li><a href="speaking.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Speaking</a></li>
+        <li><a href="media.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Media</a></li>
+        <li><a href="contact.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Contact</a></li>
+      </ul>
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="book.html" class="rounded-full bg-gradient-gold px-5 py-2.5 text-sm font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
+      </div>
+      <button data-menu-toggle type="button" aria-expanded="false" aria-controls="mobileMenu" class="grid h-11 w-11 place-items-center rounded-lg text-white lg:hidden" aria-label="Open menu">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </nav>
+  </header>
+
+  <div data-menu-backdrop class="fixed inset-0 z-50 bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden" aria-hidden="true"></div>
+  <aside id="mobileMenu" data-mobile-menu class="fixed right-0 top-0 z-50 h-full w-80 max-w-[85vw] translate-x-full bg-charcoal p-6 shadow-2xl transition-transform duration-300 lg:hidden" aria-label="Mobile navigation">
+    <div class="mb-8 flex items-center justify-between">
+      <span class="font-display text-lg font-700">Menu</span>
+      <button data-menu-toggle type="button" aria-expanded="false" class="grid h-10 w-10 place-items-center rounded-lg text-white" aria-label="Close menu"><i class="fa-solid fa-xmark text-xl"></i></button>
+    </div>
+    <ul class="space-y-1">
+      <li><a href="index.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Home</a></li>
+      <li><a href="about.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">About</a></li>
+      <li><a href="becoming-more.html" aria-current="page" class="block rounded-lg px-3 py-3 text-base font-500 text-gold transition hover:bg-white/5">Becoming More</a></li>
+      <li><a href="speaking.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Speaking</a></li>
+      <li><a href="media.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Media</a></li>
+      <li><a href="contact.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Contact</a></li>
+    </ul>
+    <div class="mt-8 space-y-3">
+      <a href="book.html" class="block rounded-full bg-gradient-gold px-5 py-3 text-center text-sm font-700 text-ink transition hover:brightness-110">Book Prince Wasim</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="relative flex min-h-screen items-center overflow-hidden pt-20">
+      <img src="assets/images/PW3.png" alt="Prince Wasim on stage" loading="eager" class="absolute inset-0 h-full w-full object-cover" width="1920" height="1080" />
+      <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/50"></div>
+
+      <div class="relative mx-auto w-full max-w-8xl px-4 py-24 sm:px-6 lg:px-8">
+        <div data-reveal class="max-w-3xl">
+          <h1 class="font-display text-5xl font-800 tracking-tight sm:text-6xl lg:text-7xl">
+            Becoming <span class="text-gradient-gold">More</span>
+          </h1>
+
+          <div class="mt-12 space-y-6 sm:mt-16">
+            <p data-reveal style="--delay:.08s" class="text-xl leading-relaxed text-white/90 sm:text-2xl">
+              Becoming More isn't about becoming someone else.
+            </p>
+            <p data-reveal style="--delay:.16s" class="text-xl leading-relaxed text-white/90 sm:text-2xl">
+              It's about becoming more of who you were created to be.
+            </p>
+            <p data-reveal style="--delay:.24s" class="text-xl leading-relaxed text-white/75 sm:text-2xl">
+              Everything you build eventually grows to the level of the person you've become.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-ink pt-16">
+    <div class="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-5">
+        <div class="lg:col-span-2">
+          <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
+            <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
+            <span class="font-display text-lg font-700">PRINCE WASIM</span>
+          </a>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-white/50">Become the person your future is waiting for. Keynote speeches, workshops and mentoring designed to help people become more.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#" aria-label="Facebook" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Explore</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="index.html" class="text-white/55 transition hover:text-gold">Home</a></li>
+            <li><a href="about.html" class="text-white/55 transition hover:text-gold">About</a></li>
+            <li><a href="becoming-more.html" class="text-white/55 transition hover:text-gold">Becoming More</a></li>
+            <li><a href="speaking.html" class="text-white/55 transition hover:text-gold">Speaking</a></li>
+            <li><a href="media.html" class="text-white/55 transition hover:text-gold">Media</a></li>
+            <li><a href="book.html" class="text-white/55 transition hover:text-gold">Book Prince Wasim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Bookings</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="mailto:bookings@princewasim.com" class="text-white/55 transition hover:text-gold">bookings@princewasim.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Support</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="contact.html" class="text-white/55 transition hover:text-gold">Contact</a></li>
+            <li><a href="privacy.html" class="text-white/55 transition hover:text-gold">Privacy policy</a></li>
+            <li><a href="terms.html" class="text-white/55 transition hover:text-gold">Terms of use</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 text-center sm:flex-row sm:text-left">
+        <p class="text-xs text-white/40">© <span data-year>2026</span> Prince Wasim. All rights reserved.</p>
+        <p class="text-xs text-white/40">Becoming More.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 grid h-12 w-12 place-items-center rounded-full bg-gradient-gold text-ink shadow-glow transition hover:brightness-110">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
