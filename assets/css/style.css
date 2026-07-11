@@ -150,6 +150,30 @@ body {
   animation-play-state: paused;
 }
 
+/* ---- Client / trusted-by logos (dark backgrounds) ----------------------- */
+.client-logo {
+  height: 2rem;
+  width: auto;
+  max-width: 8.5rem;
+  object-fit: contain;
+  opacity: 0.82;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.client-logo:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+@media (min-width: 640px) {
+  .client-logo {
+    height: 2.25rem;
+    max-width: 9.5rem;
+  }
+}
+.client-logo--mark {
+  height: 2.5rem;
+  max-width: 2.5rem;
+}
+
 /* ---- Count-up numbers keep layout stable -------------------------------- */
 .stat-num {
   font-variant-numeric: tabular-nums;
