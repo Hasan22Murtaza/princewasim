@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2000" viewBox="0 0 1600 2000" role="img" aria-label="PLACEHOLDER 01  HERO LIFESTYLE IMAGE">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a22"/>
+      <stop offset="100%" stop-color="#0b0b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="2000" fill="url(#g)"/>
+  <rect x="80" y="80" width="1440" height="1840" fill="none" stroke="#e0a83e" stroke-width="2" stroke-dasharray="16 12" opacity="0.55"/>
+  <text x="800" y="920" text-anchor="middle" fill="#e0a83e" font-family="system-ui,sans-serif" font-size="42" font-weight="700">PLACEHOLDER 01</text>
+  <text x="800" y="980" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="28" opacity="0.75">HERO LIFESTYLE IMAGE</text>
+  <text x="800" y="1040" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" opacity="0.45">Replace with final photography</text>
+  <text x="800" y="1100" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="18" opacity="0.35">assets/images/shop/placeholder-01-hero.jpg</text>
+</svg>

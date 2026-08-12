@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community — Prince Wasim</title>
+  <meta name="description" content="Join the Becoming More Community — build yourself alongside people committed to growth, accountability and becoming the best version of themselves." />
+  <link rel="canonical" href="./community.html" />
+  <link rel="icon" type="image/png" href="assets/images/PW-01.png" />
+  <link rel="apple-touch-icon" href="assets/images/PW-01.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: "#0b0b0f", charcoal: "#15151d", gold: { DEFAULT: "#e0a83e", light: "#f2c868", dark: "#b9822a" }, ember: "#e4572e" },
+          fontFamily: { display: ["Sora", "system-ui", "sans-serif"], sans: ["Inter", "system-ui", "sans-serif"] },
+          fontWeight: { 500: "500", 600: "600", 700: "700", 800: "800" },
+          maxWidth: { "8xl": "88rem" },
+          boxShadow: { glow: "0 0 60px -12px rgba(224,168,62,0.45)" },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-ink font-sans text-white antialiased selection:bg-gold selection:text-ink">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-gold focus:px-4 focus:py-2 focus:font-semibold focus:text-ink">Skip to content</a>
+
+  <header data-navbar class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+    <nav class="mx-auto flex h-20 max-w-8xl items-center justify-between px-4 sm:px-6 lg:px-8" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
+        <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
+        <span class="font-display text-lg font-700 tracking-tight">PRINCE WASIM</span>
+      </a>
+      <ul class="hidden items-center gap-8 lg:flex">
+        <li><a href="index.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Home</a></li>
+        <li><a href="about.html" class="text-sm font-500 text-white/80 transition hover:text-gold">About</a></li>
+        <li><a href="becoming-more.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Becoming More</a></li>
+        <li><a href="shop.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Shop</a></li>
+        <li><a href="community.html" aria-current="page" class="text-sm font-500 text-gold transition hover:text-gold">Community</a></li>
+        <li><a href="speaking.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Speaking</a></li>
+        <li><a href="media.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Media</a></li>
+        <li><a href="contact.html" class="text-sm font-500 text-white/80 transition hover:text-gold">Contact</a></li>
+      </ul>
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="book.html" class="rounded-full bg-gradient-gold px-5 py-2.5 text-sm font-700 text-ink transition hover:shadow-glow hover:brightness-110">Book Prince Wasim</a>
+      </div>
+      <button data-menu-toggle type="button" aria-expanded="false" aria-controls="mobileMenu" class="grid h-11 w-11 place-items-center rounded-lg text-white lg:hidden" aria-label="Open menu">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </nav>
+  </header>
+
+  <div data-menu-backdrop class="fixed inset-0 z-50 bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden" aria-hidden="true"></div>
+  <aside id="mobileMenu" data-mobile-menu class="fixed right-0 top-0 z-50 h-full w-80 max-w-[85vw] translate-x-full bg-charcoal p-6 shadow-2xl transition-transform duration-300 lg:hidden" aria-label="Mobile navigation">
+    <div class="mb-8 flex items-center justify-between">
+      <span class="font-display text-lg font-700">Menu</span>
+      <button data-menu-toggle type="button" aria-expanded="false" class="grid h-10 w-10 place-items-center rounded-lg text-white" aria-label="Close menu"><i class="fa-solid fa-xmark text-xl"></i></button>
+    </div>
+    <ul class="space-y-1">
+      <li><a href="index.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Home</a></li>
+      <li><a href="about.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">About</a></li>
+      <li><a href="becoming-more.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Becoming More</a></li>
+      <li><a href="shop.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Shop</a></li>
+      <li><a href="community.html" aria-current="page" class="block rounded-lg px-3 py-3 text-base font-500 text-gold transition hover:bg-white/5">Community</a></li>
+      <li><a href="speaking.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Speaking</a></li>
+      <li><a href="media.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Media</a></li>
+      <li><a href="contact.html" class="block rounded-lg px-3 py-3 text-base font-500 text-white/90 transition hover:bg-white/5 hover:text-gold">Contact</a></li>
+    </ul>
+    <div class="mt-8 space-y-3">
+      <a href="book.html" class="block rounded-full bg-gradient-gold px-5 py-3 text-center text-sm font-700 text-ink transition hover:brightness-110">Book Prince Wasim</a>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- SUCCESS STATE (shown after form submission) -->
+    <section id="successState" class="hidden min-h-screen items-center justify-center px-4 pt-28 pb-24 sm:px-6">
+      <div class="mx-auto max-w-2xl text-center">
+        <span class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-600 uppercase tracking-[0.3em] text-gold">Application Received</span>
+        <h1 class="mt-8 font-display text-5xl font-800 tracking-tight sm:text-6xl">Welcome.</h1>
+        <p class="mt-6 text-xl text-white/80">Your application has been received.</p>
+        <div class="rule-gold mx-auto mt-10 w-24"></div>
+        <div class="mt-10 space-y-5 text-lg leading-relaxed text-white/70">
+          <p>Every application is reviewed personally.</p>
+          <p>If selected, you'll receive an invitation by email.</p>
+        </div>
+        <div class="rule-gold mx-auto mt-10 w-24"></div>
+        <div class="mt-10 space-y-4 text-lg text-white/80">
+          <p>Until then…</p>
+          <p class="font-display text-xl font-700 text-white">Keep building yourself. Never stop believing in you.</p>
+          <p class="font-display text-2xl font-700 text-gradient-gold">Keep becoming more.</p>
+        </div>
+        <p class="mt-12 font-display text-lg font-600 text-white/60">– Prince Wasim</p>
+        <a href="index.html" class="mt-10 inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-8 py-4 text-base font-600 text-white backdrop-blur transition hover:border-gold hover:text-gold">
+          Return Home
+        </a>
+      </div>
+    </section>
+
+    <!-- PAGE CONTENT (hidden after form submission) -->
+    <div id="pageContent">
+
+      <!-- SECTION 1 — HERO -->
+      <section class="relative flex min-h-screen items-center overflow-hidden pt-20">
+        <img src="assets/images/PW3.png" alt="Prince Wasim speaking to an audience" loading="eager" class="absolute inset-0 h-full w-full object-cover" width="1920" height="1080" />
+        <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-ink/50"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/60"></div>
+
+        <div class="relative mx-auto w-full max-w-8xl px-4 py-24 sm:px-6 lg:px-8">
+          <div data-reveal class="mx-auto max-w-3xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-600 uppercase tracking-[0.3em] text-gold">
+              The Becoming More Community
+            </span>
+            <div class="rule-gold mx-auto mt-8 w-24"></div>
+            <h1 data-reveal style="--delay:.08s" class="mt-8 font-display text-4xl font-800 leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              Become the person your future is <span class="text-gradient-gold">waiting for.</span>
+            </h1>
+            <div class="rule-gold mx-auto mt-8 w-24"></div>
+
+            <div data-reveal style="--delay:.16s" class="mt-10 space-y-5 text-lg leading-relaxed text-white/80 sm:text-xl">
+              <p>The Becoming More Community exists for people who know they're capable of more.</p>
+              <p>This isn't another online community.</p>
+              <p>It's a place to build yourself alongside people who are committed to growth, accountability and becoming the best version of themselves.</p>
+              <p>Whether you're building your career, your business, your family or simply rebuilding yourself…</p>
+              <p class="font-display text-xl font-700 text-white sm:text-2xl">It all starts with you.</p>
+            </div>
+
+            <a href="#application" data-reveal style="--delay:.24s" class="group mt-12 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
+              Apply for Founding Membership <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 — WHY BECOMING MORE? -->
+      <section class="py-24 sm:py-32">
+        <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+          <div data-reveal class="rule-gold mx-auto w-24"></div>
+          <h2 data-reveal style="--delay:.08s" class="mt-10 font-display text-4xl font-800 leading-tight tracking-tight sm:text-5xl">
+            Why Becoming More?
+          </h2>
+          <div data-reveal style="--delay:.12s" class="mt-10 space-y-4 text-lg leading-relaxed text-white/75">
+            <p>Most people spend their lives trying to build everything around them…</p>
+          </div>
+          <ul data-reveal style="--delay:.16s" class="mx-auto mt-8 max-w-sm space-y-3 text-left">
+            <li class="flex items-center gap-3 text-lg font-600 text-white/90"><span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span>Their career.</li>
+            <li class="flex items-center gap-3 text-lg font-600 text-white/90"><span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span>Their business.</li>
+            <li class="flex items-center gap-3 text-lg font-600 text-white/90"><span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span>Their relationships.</li>
+            <li class="flex items-center gap-3 text-lg font-600 text-white/90"><span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span>Their finances.</li>
+          </ul>
+          <p data-reveal style="--delay:.2s" class="mt-10 text-lg leading-relaxed text-white/70">
+            But very few spend enough time building themselves.
+          </p>
+          <p data-reveal style="--delay:.24s" class="mt-6 text-lg leading-relaxed text-white/70">
+            Because when you build yourself first…
+          </p>
+          <p data-reveal style="--delay:.28s" class="mt-6 font-display text-2xl font-700 text-gradient-gold sm:text-3xl">
+            Everything else becomes stronger.
+          </p>
+          <div data-reveal style="--delay:.32s" class="rule-gold mx-auto mt-10 w-24"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 — INSIDE THE COMMUNITY -->
+      <section class="relative overflow-hidden bg-charcoal py-24 sm:py-32">
+        <div class="pointer-events-none absolute -left-24 top-0 h-96 w-96 rounded-full bg-gold/10 blur-3xl"></div>
+        <div class="relative mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+          <div data-reveal class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-600 uppercase tracking-[0.3em] text-gold">What You Get</p>
+            <h2 class="mt-3 font-display text-4xl font-800 tracking-tight sm:text-5xl">Inside the Community</h2>
+          </div>
+          <ul class="mx-auto mt-14 grid max-w-5xl gap-4 sm:grid-cols-2">
+            <li data-reveal class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="pt-2 font-600 text-white/90">Weekly live mentoring sessions</span>
+            </li>
+            <li data-reveal style="--delay:.04s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-trophy"></i></span>
+              <span class="pt-2 font-600 text-white/90">Monthly growth challenges</span>
+            </li>
+            <li data-reveal style="--delay:.08s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-puzzle-piece"></i></span>
+              <span class="pt-2 font-600 text-white/90">Practical frameworks you can apply immediately</span>
+            </li>
+            <li data-reveal style="--delay:.12s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-comments"></i></span>
+              <span class="pt-2 font-600 text-white/90">Live Q&amp;A sessions</span>
+            </li>
+            <li data-reveal style="--delay:.16s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-handshake"></i></span>
+              <span class="pt-2 font-600 text-white/90">Accountability partners</span>
+            </li>
+            <li data-reveal style="--delay:.2s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-lock"></i></span>
+              <span class="pt-2 font-600 text-white/90">Private community</span>
+            </li>
+            <li data-reveal style="--delay:.24s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-calendar-star"></i></span>
+              <span class="pt-2 font-600 text-white/90">Early access to workshops and live events</span>
+            </li>
+            <li data-reveal style="--delay:.28s" class="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-5 backdrop-blur">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><i class="fa-solid fa-book-open"></i></span>
+              <span class="pt-2 font-600 text-white/90">Exclusive resources</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECTION 4 — WHAT WE'LL EXPLORE TOGETHER -->
+      <section class="py-24 sm:py-32">
+        <div class="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+          <div data-reveal class="mx-auto max-w-2xl text-center">
+            <div class="rule-gold mx-auto w-24"></div>
+            <h2 class="mt-10 font-display text-4xl font-800 tracking-tight sm:text-5xl">What We'll Explore Together</h2>
+          </div>
+          <div data-reveal style="--delay:.08s" class="mx-auto mt-14 flex max-w-5xl flex-wrap justify-center gap-3">
+            <span class="rounded-full border border-gold/30 bg-gold/10 px-5 py-2.5 text-sm font-600 text-gold">Identity</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Discipline</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Confidence</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Clarity</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Consistency</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Purpose</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Leadership</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Relationships</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Communication</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Business</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Personal Branding</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Money Mindset</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Health</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Habits</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Resilience</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Decision Making</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-600 text-white/85">Faith &amp; Perspective</span>
+          </div>
+          <div data-reveal style="--delay:.16s" class="rule-gold mx-auto mt-14 w-24"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 — IS THIS COMMUNITY FOR YOU? -->
+      <section class="bg-charcoal py-24 sm:py-32">
+        <div class="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+          <div data-reveal class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-600 uppercase tracking-[0.3em] text-gold">Is This For You?</p>
+            <h2 class="mt-3 font-display text-4xl font-800 tracking-tight sm:text-5xl">Is This Community For You?</h2>
+          </div>
+          <div class="mx-auto mt-14 grid max-w-5xl gap-8 lg:grid-cols-2">
+            <div data-reveal class="rounded-3xl border border-gold/30 bg-ink p-8 sm:p-10">
+              <h3 class="font-display text-2xl font-700 text-gold">YES if…</h3>
+              <ul class="mt-6 space-y-4">
+                <li class="flex items-start gap-3 text-white/85"><span class="mt-0.5 shrink-0 text-gold"><i class="fa-solid fa-check"></i></span>You know you're capable of more.</li>
+                <li class="flex items-start gap-3 text-white/85"><span class="mt-0.5 shrink-0 text-gold"><i class="fa-solid fa-check"></i></span>You're ready to take responsibility for your life.</li>
+                <li class="flex items-start gap-3 text-white/85"><span class="mt-0.5 shrink-0 text-gold"><i class="fa-solid fa-check"></i></span>You want accountability.</li>
+                <li class="flex items-start gap-3 text-white/85"><span class="mt-0.5 shrink-0 text-gold"><i class="fa-solid fa-check"></i></span>You're committed to becoming the best version of yourself.</li>
+                <li class="flex items-start gap-3 text-white/85"><span class="mt-0.5 shrink-0 text-gold"><i class="fa-solid fa-check"></i></span>You value growth over comfort.</li>
+              </ul>
+            </div>
+            <div data-reveal style="--delay:.08s" class="rounded-3xl border border-white/10 bg-ink p-8 sm:p-10">
+              <h3 class="font-display text-2xl font-700 text-white/70">This probably isn't for you if…</h3>
+              <ul class="mt-6 space-y-4">
+                <li class="flex items-start gap-3 text-white/60"><span class="mt-0.5 shrink-0 text-white/40"><i class="fa-solid fa-xmark"></i></span>You're looking for quick motivation.</li>
+                <li class="flex items-start gap-3 text-white/60"><span class="mt-0.5 shrink-0 text-white/40"><i class="fa-solid fa-xmark"></i></span>You expect someone else to change your life.</li>
+                <li class="flex items-start gap-3 text-white/60"><span class="mt-0.5 shrink-0 text-white/40"><i class="fa-solid fa-xmark"></i></span>You're unwilling to take action.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 — FOUNDING MEMBERS -->
+      <section class="py-24 sm:py-32">
+        <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+          <div data-reveal class="rule-gold mx-auto w-24"></div>
+          <h2 data-reveal style="--delay:.08s" class="mt-10 font-display text-4xl font-800 tracking-tight sm:text-5xl">Founding Members</h2>
+          <div data-reveal style="--delay:.12s" class="mt-10 space-y-5 text-lg leading-relaxed text-white/75">
+            <p class="font-display text-xl font-700 text-gold">Applications are now open.</p>
+            <p>We're intentionally keeping our first intake small.</p>
+            <p>Not to create exclusivity.</p>
+            <p>To protect the quality of the community.</p>
+            <p>Every application is personally reviewed.</p>
+            <p>If accepted, you'll receive an invitation to become one of our Founding Members.</p>
+          </div>
+          <div data-reveal style="--delay:.16s" class="rule-gold mx-auto mt-10 w-24"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7 — APPLICATION FORM -->
+      <section id="application" class="relative overflow-hidden bg-charcoal py-24 sm:py-32">
+        <div class="pointer-events-none absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-gold/10 blur-3xl"></div>
+        <div class="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <div data-reveal class="text-center">
+            <p class="text-sm font-600 uppercase tracking-[0.3em] text-gold">Application</p>
+            <h2 class="mt-3 font-display text-4xl font-800 tracking-tight sm:text-5xl">Apply for Founding Membership</h2>
+          </div>
+
+          <form id="communityForm" data-reveal style="--delay:.08s" class="mt-14 rounded-3xl border border-white/10 bg-ink p-8 sm:p-10" action="#" method="post" novalidate>
+
+            <!-- Personal Information -->
+            <fieldset class="space-y-5">
+              <legend class="font-display text-xl font-700 text-gold">Personal Information</legend>
+
+              <div>
+                <label for="fullName" class="block text-sm font-600 text-white/80">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required autocomplete="name" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-600 text-white/80">Email Address</label>
+                <input type="email" id="email" name="email" required autocomplete="email" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="mobile" class="block text-sm font-600 text-white/80">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" required autocomplete="tel" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="country" class="block text-sm font-600 text-white/80">Country</label>
+                <input type="text" id="country" name="country" required autocomplete="country-name" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="age" class="block text-sm font-600 text-white/80">Age</label>
+                <input type="number" id="age" name="age" required min="16" max="120" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="instagram" class="block text-sm font-600 text-white/80">Instagram Username <span class="text-white/40">(Optional)</span></label>
+                <input type="text" id="instagram" name="instagram" autocomplete="off" placeholder="@username" class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+              <div>
+                <label for="occupation" class="block text-sm font-600 text-white/80">Occupation</label>
+                <input type="text" id="occupation" name="occupation" required class="mt-2 w-full rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold" />
+              </div>
+            </fieldset>
+
+            <div class="rule-gold my-10 w-full"></div>
+
+            <!-- Tell us about yourself -->
+            <fieldset class="space-y-8">
+              <legend class="font-display text-xl font-700 text-gold">Tell us about yourself</legend>
+
+              <!-- Q1 -->
+              <div>
+                <label for="q1" class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">1</span>
+                  Where are you in life right now?
+                </label>
+                <textarea id="q1" name="q1_lifeNow" rows="4" required class="mt-3 w-full resize-y rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold"></textarea>
+              </div>
+
+              <!-- Q2 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">2</span>
+                  What area of your life would you most like to improve?
+                </p>
+                <div class="mt-3 grid gap-2 sm:grid-cols-2">
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Confidence" class="accent-gold" /> Confidence</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Discipline" class="accent-gold" /> Discipline</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Purpose" class="accent-gold" /> Purpose</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Relationships" class="accent-gold" /> Relationships</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Career" class="accent-gold" /> Career</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Business" class="accent-gold" /> Business</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Health" class="accent-gold" /> Health</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Financial Growth" class="accent-gold" /> Financial Growth</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Leadership" class="accent-gold" /> Leadership</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="checkbox" name="q2_improve" value="Communication" class="accent-gold" /> Communication</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40 sm:col-span-2"><input type="checkbox" name="q2_improve" value="Other" class="accent-gold" /> Other</label>
+                </div>
+              </div>
+
+              <!-- Q3 -->
+              <div>
+                <label for="q3" class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">3</span>
+                  Why do you want to become part of Becoming More?
+                </label>
+                <textarea id="q3" name="q3_why" rows="4" required class="mt-3 w-full resize-y rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold"></textarea>
+              </div>
+
+              <!-- Q4 -->
+              <div>
+                <label for="q4" class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">4</span>
+                  What would success look like for you one year from now?
+                </label>
+                <textarea id="q4" name="q4_success" rows="4" required class="mt-3 w-full resize-y rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold"></textarea>
+              </div>
+
+              <!-- Q5 -->
+              <div>
+                <label for="q5" class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">5</span>
+                  What's stopping you from becoming that person today?
+                </label>
+                <textarea id="q5" name="q5_stopping" rows="4" required class="mt-3 w-full resize-y rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold"></textarea>
+              </div>
+
+              <!-- Q6 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">6</span>
+                  Which best describes your current situation?
+                </p>
+                <div class="mt-3 space-y-2">
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Student" required class="accent-gold" /> Student</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Employed" class="accent-gold" /> Employed</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Self-employed" class="accent-gold" /> Self-employed</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Business Owner" class="accent-gold" /> Business Owner</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Parent" class="accent-gold" /> Parent</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Between Jobs" class="accent-gold" /> Between Jobs</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q6_situation" value="Other" class="accent-gold" /> Other</label>
+                </div>
+              </div>
+
+              <!-- Q7 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">7</span>
+                  Which best describes your current monthly income? <span class="text-white/40">(Optional)</span>
+                </p>
+                <div class="mt-3 space-y-2">
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="Under £1,000" class="accent-gold" /> Under £1,000</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="£1,000–£2,499" class="accent-gold" /> £1,000–£2,499</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="£2,500–£4,999" class="accent-gold" /> £2,500–£4,999</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="£5,000–£9,999" class="accent-gold" /> £5,000–£9,999</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="£10,000+" class="accent-gold" /> £10,000+</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q7_income" value="Prefer not to say" class="accent-gold" /> Prefer not to say</label>
+                </div>
+              </div>
+
+              <!-- Q8 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">8</span>
+                  How much time are you willing to invest in yourself every week?
+                </p>
+                <div class="mt-3 space-y-2">
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q8_time" value="1–2 Hours" required class="accent-gold" /> 1–2 Hours</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q8_time" value="3–5 Hours" class="accent-gold" /> 3–5 Hours</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q8_time" value="5–10 Hours" class="accent-gold" /> 5–10 Hours</label>
+                  <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q8_time" value="10+ Hours" class="accent-gold" /> 10+ Hours</label>
+                </div>
+              </div>
+
+              <!-- Q9 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">9</span>
+                  Have you invested in your own personal growth before?
+                </p>
+                <div class="mt-3 flex gap-4">
+                  <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_invested" value="Yes" required class="accent-gold" /> Yes</label>
+                  <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_invested" value="No" class="accent-gold" /> No</label>
+                </div>
+                <div id="q9FollowUp" class="mt-4 hidden">
+                  <p class="text-sm font-600 text-white/70">Approximately how much have you invested over the last 12 months?</p>
+                  <div class="mt-3 space-y-2">
+                    <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_amount" value="£0" class="accent-gold" /> £0</label>
+                    <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_amount" value="Under £250" class="accent-gold" /> Under £250</label>
+                    <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_amount" value="£250–£1,000" class="accent-gold" /> £250–£1,000</label>
+                    <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_amount" value="£1,000–£5,000" class="accent-gold" /> £1,000–£5,000</label>
+                    <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-charcoal px-4 py-3 transition hover:border-gold/40"><input type="radio" name="q9_amount" value="£5,000+" class="accent-gold" /> £5,000+</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Q10 -->
+              <div>
+                <p class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">10</span>
+                  How committed are you to becoming the best version of yourself?
+                </p>
+                <div class="mt-4">
+                  <div class="flex items-center justify-between text-sm text-white/50">
+                    <span>1</span>
+                    <span id="commitmentValue" class="font-display text-2xl font-700 text-gold">5</span>
+                    <span>10</span>
+                  </div>
+                  <input type="range" id="q10_commitment" name="q10_commitment" min="1" max="10" value="5" class="mt-2 w-full accent-gold" />
+                </div>
+              </div>
+
+              <!-- Q11 -->
+              <div>
+                <label for="q11" class="flex items-baseline gap-2 text-sm font-600 text-white/80">
+                  <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-xs font-700 text-gold">11</span>
+                  Why should we invite you to become one of our Founding Members?
+                </label>
+                <textarea id="q11" name="q11_invite" rows="4" required class="mt-3 w-full resize-y rounded-xl border border-white/15 bg-charcoal px-4 py-3 text-white outline-none transition placeholder:text-white/30 focus:border-gold"></textarea>
+              </div>
+            </fieldset>
+
+            <div class="rule-gold my-10 w-full"></div>
+
+            <!-- Declaration -->
+            <fieldset class="space-y-4">
+              <legend class="font-display text-xl font-700 text-gold">Declaration</legend>
+              <label class="flex cursor-pointer items-start gap-3 text-sm text-white/80">
+                <input type="checkbox" name="decl_application" required class="mt-1 accent-gold" />
+                I understand this is an application and acceptance is not guaranteed.
+              </label>
+              <label class="flex cursor-pointer items-start gap-3 text-sm text-white/80">
+                <input type="checkbox" name="decl_participation" required class="mt-1 accent-gold" />
+                I understand this community requires active participation.
+              </label>
+              <label class="flex cursor-pointer items-start gap-3 text-sm text-white/80">
+                <input type="checkbox" name="decl_committed" required class="mt-1 accent-gold" />
+                I'm committed to becoming more.
+              </label>
+            </fieldset>
+
+            <button type="submit" class="mt-10 w-full rounded-full bg-gradient-gold px-8 py-4 text-base font-700 text-ink transition hover:shadow-glow hover:brightness-110">
+              Apply for Founding Membership
+            </button>
+          </form>
+        </div>
+      </section>
+
+    </div><!-- /#pageContent -->
+  </main>
+
+  <footer id="siteFooter" class="border-t border-white/10 bg-ink pt-16">
+    <div class="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-5">
+        <div class="lg:col-span-2">
+          <a href="index.html" class="flex items-center gap-2.5" aria-label="Prince Wasim home">
+            <img src="assets/images/PW-01.png" alt="Prince Wasim logo" width="72" height="42" class="h-10 w-auto" />
+            <span class="font-display text-lg font-700">PRINCE WASIM</span>
+          </a>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-white/50">Become the person your future is waiting for. Keynote speeches, workshops and mentoring designed to help people become more.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#" aria-label="Facebook" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Explore</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="index.html" class="text-white/55 transition hover:text-gold">Home</a></li>
+            <li><a href="about.html" class="text-white/55 transition hover:text-gold">About</a></li>
+            <li><a href="becoming-more.html" class="text-white/55 transition hover:text-gold">Becoming More</a></li>
+            <li><a href="shop.html" class="text-white/55 transition hover:text-gold">Shop</a></li>
+            <li><a href="community.html" class="text-white/55 transition hover:text-gold">Community</a></li>
+            <li><a href="speaking.html" class="text-white/55 transition hover:text-gold">Speaking</a></li>
+            <li><a href="media.html" class="text-white/55 transition hover:text-gold">Media</a></li>
+            <li><a href="book.html" class="text-white/55 transition hover:text-gold">Book Prince Wasim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Bookings</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="mailto:bookings@princewasim.com" class="text-white/55 transition hover:text-gold">bookings@princewasim.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-700 uppercase tracking-wider text-white/80">Support</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="contact.html" class="text-white/55 transition hover:text-gold">Contact</a></li>
+            <li><a href="privacy.html" class="text-white/55 transition hover:text-gold">Privacy policy</a></li>
+            <li><a href="terms.html" class="text-white/55 transition hover:text-gold">Terms of use</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 text-center sm:flex-row sm:text-left">
+        <p class="text-xs text-white/40">© <span data-year>2026</span> Prince Wasim. All rights reserved.</p>
+        <p class="text-xs text-white/40">Becoming More.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 grid h-12 w-12 place-items-center rounded-full bg-gradient-gold text-ink shadow-glow transition hover:brightness-110">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      "use strict";
+
+      var form = document.getElementById("communityForm");
+      var pageContent = document.getElementById("pageContent");
+      var successState = document.getElementById("successState");
+      var siteFooter = document.getElementById("siteFooter");
+      var backToTop = document.getElementById("backToTop");
+      var commitmentSlider = document.getElementById("q10_commitment");
+      var commitmentValue = document.getElementById("commitmentValue");
+      var q9FollowUp = document.getElementById("q9FollowUp");
+
+      if (commitmentSlider && commitmentValue) {
+        commitmentSlider.addEventListener("input", function () {
+          commitmentValue.textContent = commitmentSlider.value;
+        });
+      }
+
+      document.querySelectorAll('input[name="q9_invested"]').forEach(function (radio) {
+        radio.addEventListener("change", function () {
+          if (!q9FollowUp) return;
+          var show = radio.value === "Yes" && radio.checked;
+          q9FollowUp.classList.toggle("hidden", !show);
+          if (!show) {
+            q9FollowUp.querySelectorAll('input[name="q9_amount"]').forEach(function (r) { r.checked = false; });
+          }
+        });
+      });
+
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          var investedYes = form.querySelector('input[name="q9_invested"]:checked');
+          if (investedYes && investedYes.value === "Yes") {
+            var amount = form.querySelector('input[name="q9_amount"]:checked');
+            if (!amount) {
+              alert("Please select how much you have invested in personal growth over the last 12 months.");
+              return;
+            }
+          }
+          pageContent.classList.add("hidden");
+          if (siteFooter) siteFooter.classList.add("hidden");
+          if (backToTop) backToTop.classList.add("hidden");
+          successState.classList.remove("hidden");
+          successState.classList.add("flex");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
